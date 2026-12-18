@@ -1,0 +1,4 @@
+API key	"Password for the API"	A unique string that identifies your account and authorizes requests
+Rate limit	"They're throttling me"	Maximum requests per minute/hour to prevent abuse and ensure fair usage
+Token	"A word" (in API context)	A billing unit: input and output tokens are counted and charged separately
+Streaming	"Real-time responses"	Getting the response wo

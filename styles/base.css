@@ -1,0 +1,36 @@
+/* ---------- Variables ---------- */
+:root {
+    --dark: #0b0b1a;
+    --accent: #7c3aed;
+    --accent-2: #3b82f6;
+    --text-light: #e5e7eb;
+    --nav-height: 80px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--nav-height);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--accent-2);
+}
