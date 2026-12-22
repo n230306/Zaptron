@@ -1,0 +1,211 @@
+/* ---------- 1000px and below: navbar becomes two rows ---------- */
+/* Row 1: logo (left) + search/cart (right). Row 2: the links. */
+@media (max-width: 1000px) {
+    :root {
+        --nav-height: 110px;   /* taller bar, so anchor links still land below it */
+    }
+
+    .nav {
+        grid-template-columns: 1fr auto;
+        row-gap: 6px;
+        padding: 8px 12px;
+    }
+
+    .logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .logo img {
+        width: 170px;
+    }
+
+    .nav-actions {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .nav-links {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2px;
+    }
+}
+
+
+/* ---------- 768px and below: tablets and large phones ---------- */
+@media (max-width: 768px) {
+
+    /* hero: stack everything and centre it */
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        min-height: 60vh;
+        padding: 50px 6%;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .hero-text,
+    .hero-image {
+        flex: none;
+    }
+
+    .hero-text {
+        max-width: none;
+    }
+
+    .hero p {
+        margin: 0 auto 30px;
+    }
+
+    .hero-image {
+        max-width: 420px;
+    }
+
+    /* the dark layer over the video: even across the whole width, since text is centred now */
+    .hero-overlay {
+        background: rgba(11, 11, 26, 0.7);
+    }
+
+    /* tighter section spacing */
+    .categories,
+    .products,
+    .why-us {
+        padding: 56px 6%;
+    }
+
+    .products > h2 {
+        margin-bottom: 36px;
+    }
+
+    .product-group {
+        margin-bottom: 50px;
+    }
+
+    .product-group h3 {
+        font-size: 1.5rem;
+    }
+
+    /* two product cards per row, like most shopping apps */
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+
+
+/* ---------- 600px and below: phones ---------- */
+@media (max-width: 600px) {
+
+    /* navbar links: the logo already goes Home, so drop the Home link to save room */
+    .nav-links li:first-child {
+        display: none;
+    }
+
+    .nav-links a {
+        padding: 10px 8px;
+        font-size: 0.85rem;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /* categories */
+    .category-grid {
+        gap: 16px;
+        margin-top: 30px;
+    }
+
+    .category-card {
+        padding: 28px 16px;
+    }
+
+    /* product cards: smaller text and padding to fit two columns */
+    .product-grid {
+        gap: 12px;
+    }
+
+    .product-card {
+        padding: 12px;
+    }
+
+    .product-card h4 {
+        font-size: 0.95rem;
+    }
+
+    .price {
+        margin-bottom: 12px;
+        font-size: 1.05rem;
+    }
+
+    .product-card .btn {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    /* why choose us: two per row */
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px 16px;
+        margin-top: 36px;
+    }
+
+    .why-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+
+    .why-item h3 {
+        font-size: 1.05rem;
+    }
+
+    .why-item p {
+        font-size: 0.9rem;
+    }
+
+    /* footer */
+    .footer {
+        padding: 48px 6% 0;
+    }
+
+    .footer-grid {
+        gap: 32px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        margin-top: 36px;
+        text-align: center;
+    }
+
+    /* background-music player (audio.css): full-width bar at the bottom */
+    .bg-audio {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        width: auto;
+        max-width: none;
+    }
+
+    body {
+        padding-bottom: 60px;   /* so the player doesn't cover the end of the footer */
+    }
+}
+
+
+/* ---------- 360px and below: small phones ---------- */
+@media (max-width: 360px) {
+    .nav-links a {
+        padding: 10px 6px;
+        font-size: 0.8rem;
+    }
+}

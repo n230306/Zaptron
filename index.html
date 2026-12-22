@@ -1,272 +1,370 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Zaptron | Mobiles, Laptops &amp; Gaming Gear</title>
-    <link rel="stylesheet" href="styles/base.css">
-    <link rel="stylesheet" href="styles/categories.css">
-    <link rel="stylesheet" href="styles/hero.css">
-    <link rel="stylesheet" href="styles/navbar.css">
-    <link rel="stylesheet" href="styles/products.css">
-    <link rel="stylesheet" href="styles/footer.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-<body>
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/categories.css" />
+    <link rel="stylesheet" href="styles/hero.css" />
+    <link rel="stylesheet" href="styles/navbar.css" />
+    <link rel="stylesheet" href="styles/products.css" />
+    <link rel="stylesheet" href="styles/footer.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
     <header class="header">
-        <nav class="nav" aria-label="Main navigation">
-            <a href="#home" class="logo">
-                <img src="images/logos/Futuristic Zaptron Gaming Logo.png" alt="Zaptron">
-            </a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#mobiles">Mobiles</a></li>
-                <li><a href="#laptops">Laptops</a></li>
-                <li><a href="#gaming">Gaming Zone</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="nav-actions">
-                <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
-                <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
-            </div>
-        </nav>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" class="logo">
+          <img
+            src="images/logos/Futuristic Zaptron Gaming Logo.png"
+            alt="Zaptron"
+          />
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#mobiles">Mobiles</a></li>
+          <li><a href="#laptops">Laptops</a></li>
+          <li><a href="#gaming">Gaming Zone</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#" aria-label="Search"
+            ><i class="fa-solid fa-magnifying-glass"></i
+          ></a>
+          <a href="#" aria-label="Cart"
+            ><i class="fa-solid fa-cart-shopping"></i
+          ></a>
+        </div>
+      </nav>
     </header>
 
     <section class="hero" id="home">
-        <div class="hero-text">
-            <h1>Unleash What&rsquo;s <span>Possible.</span></h1>
-            <p>Explore the latest smartphones, laptops, gaming consoles and accessories, all in one place.</p>
-            <a href="#mobiles" class="btn">Shop Now</a>
-        </div>
+      <div class="hero-text">
+        <h1>Unleash What&rsquo;s <span>Possible.</span></h1>
+        <p>
+          Explore the latest smartphones, laptops, gaming consoles and
+          accessories, all in one place.
+        </p>
+        <a href="#mobiles" class="btn">Shop Now</a>
+      </div>
 
-        <div class="hero-image">
-            <img src="images/logos/herosection.png" alt="Smartphone, laptop and gaming controller">
-        </div>
+      <div class="hero-image">
+        <img
+          src="images/logos/herosection.png"
+          alt="Smartphone, laptop and gaming controller"
+        />
+      </div>
     </section>
 
     <section id="categories" class="categories">
-        <h2>Shop by Category</h2>
-        <p class="section-sub">Find exactly what you need.</p>
+      <h2>Shop by Category</h2>
+      <p class="section-sub">Find exactly what you need.</p>
 
-        <div class="category-grid">
-            <a href="#mobiles" class="category-card">
-                <i class="fa-solid fa-mobile-screen"></i>
-                <h3>Mobiles</h3>
-                <p>Latest smartphones</p>
-            </a>
+      <div class="category-grid">
+        <a href="#mobiles" class="category-card">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h3>Mobiles</h3>
+          <p>Latest smartphones</p>
+        </a>
 
-            <a href="#laptops" class="category-card">
-                <i class="fa-solid fa-laptop"></i>
-                <h3>Laptops</h3>
-                <p>Work and gaming</p>
-            </a>
+        <a href="#laptops" class="category-card">
+          <i class="fa-solid fa-laptop"></i>
+          <h3>Laptops</h3>
+          <p>Work and gaming</p>
+        </a>
 
-            <a href="#gaming" class="category-card">
-                <i class="fa-brands fa-playstation"></i>
-                <h3>Gaming Zone</h3>
-                <p>Consoles and controllers</p>
-            </a>
-        </div>
+        <a href="#gaming" class="category-card">
+          <i class="fa-brands fa-playstation"></i>
+          <h3>Gaming Zone</h3>
+          <p>Consoles and controllers</p>
+        </a>
+      </div>
     </section>
 
     <section id="products" class="products">
-        <h2>Featured Products</h2>
+      <h2>Featured Products</h2>
 
-        <!-- ========== MOBILES ========== -->
-        <div id="mobiles" class="product-group">
-            <h3>Mobiles</h3>
-            <div class="product-grid">
+      <!-- ========== MOBILES ========== -->
+      <div id="mobiles" class="product-group">
+        <h3>Mobiles</h3>
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="images/Mobiles/GalaxyFold8 Ultra.webp"
+              alt="Galaxy Z Fold8 Ultra"
+              loading="lazy"
+            />
+            <h4>Galaxy Z Fold8 Ultra</h4>
+            <p class="price">₹1,64,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Mobiles/GalaxyFold8 Ultra.webp" alt="Galaxy Z Fold8 Ultra" loading="lazy">
-                    <h4>Galaxy Z Fold8 Ultra</h4>
-                    <p class="price">₹1,64,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Mobiles/VivoT5PRo.webp"
+              alt="Vivo T5 Pro 5G"
+              loading="lazy"
+            />
+            <h4>Vivo T5 Pro 5G</h4>
+            <p class="price">₹32,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Mobiles/VivoT5PRo.webp" alt="Vivo T5 Pro 5G" loading="lazy">
-                    <h4>Vivo T5 Pro 5G</h4>
-                    <p class="price">₹32,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Mobiles/RedmiNote15pro.webp"
+              alt="Redmi Note 15 Pro+"
+              loading="lazy"
+            />
+            <h4>Redmi Note 15 Pro+</h4>
+            <p class="price">₹29,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Mobiles/RedmiNote15pro.webp" alt="Redmi Note 15 Pro+" loading="lazy">
-                    <h4>Redmi Note 15 Pro+</h4>
-                    <p class="price">₹29,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Mobiles/Iphone17promax.webp"
+              alt="iPhone 17 Pro Max"
+              loading="lazy"
+            />
+            <h4>iPhone 17 Pro Max</h4>
+            <p class="price">₹1,49,900</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Mobiles/Iphone17promax.webp" alt="iPhone 17 Pro Max" loading="lazy">
-                    <h4>iPhone 17 Pro Max</h4>
-                    <p class="price">₹1,49,900</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Mobiles/Motorola Edge70fusion.webp"
+              alt="Motorola Edge 70 Fusion"
+              loading="lazy"
+            />
+            <h4>Motorola Edge 70 Fusion</h4>
+            <p class="price">₹27,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Mobiles/Motorola Edge70fusion.webp" alt="Motorola Edge 70 Fusion" loading="lazy">
-                    <h4>Motorola Edge 70 Fusion</h4>
-                    <p class="price">₹27,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
-
-                <article class="product-card">
-                    <img src="images/Mobiles/OPPOF27PRO5G.webp" alt="Oppo F27 Pro 5G" loading="lazy">
-                    <h4>Oppo F27 Pro 5G</h4>
-                    <p class="price">₹29,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
-
-            </div>
+          <article class="product-card">
+            <img
+              src="images/Mobiles/OPPOF27PRO5G.webp"
+              alt="Oppo F27 Pro 5G"
+              loading="lazy"
+            />
+            <h4>Oppo F27 Pro 5G</h4>
+            <p class="price">₹29,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
         </div>
+      </div>
 
-        <!-- ========== LAPTOPS ========== -->
-        <div id="laptops" class="product-group">
-            <h3>Laptops</h3>
-            <div class="product-grid">
+      <!-- ========== LAPTOPS ========== -->
+      <div id="laptops" class="product-group">
+        <h3>Laptops</h3>
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="images/Laptops/Aero 14 Ultrabook.jpg"
+              alt="Aero 14 Ultrabook"
+              loading="lazy"
+            />
+            <h4>Aero 14 Ultrabook</h4>
+            <p class="price">₹64,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Laptops/Aero 14 Ultrabook.jpg" alt="Aero 14 Ultrabook" loading="lazy">
-                    <h4>Aero 14 Ultrabook</h4>
-                    <p class="price">₹64,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Laptops/Vortex 15 Gaming Laptop.jpg"
+              alt="Vortex 15 Gaming Laptop"
+              loading="lazy"
+            />
+            <h4>Vortex 15 Gaming Laptop</h4>
+            <p class="price">₹89,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Laptops/Vortex 15 Gaming Laptop.jpg" alt="Vortex 15 Gaming Laptop" loading="lazy">
-                    <h4>Vortex 15 Gaming Laptop</h4>
-                    <p class="price">₹89,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Laptops/ProBook 15 Business Laptop.webp"
+              alt="ProBook 15 Business Laptop"
+              loading="lazy"
+            />
+            <h4>ProBook 15 Business Laptop</h4>
+            <p class="price">₹54,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Laptops/ProBook 15 Business Laptop.webp" alt="ProBook 15 Business Laptop" loading="lazy">
-                    <h4>ProBook 15 Business Laptop</h4>
-                    <p class="price">₹54,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Laptops/Slate 13 2-in-1 Laptop.webp"
+              alt="Slate 13 2-in-1 Laptop"
+              loading="lazy"
+            />
+            <h4>Slate 13 2-in-1 Laptop</h4>
+            <p class="price">₹59,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Laptops/Slate 13 2-in-1 Laptop.webp" alt="Slate 13 2-in-1 Laptop" loading="lazy">
-                    <h4>Slate 13 2-in-1 Laptop</h4>
-                    <p class="price">₹59,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Laptops/Titan 17 Creator Laptop.png"
+              alt="Titan 17 Creator Laptop"
+              loading="lazy"
+            />
+            <h4>Titan 17 Creator Laptop</h4>
+            <p class="price">₹1,29,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Laptops/Titan 17 Creator Laptop.png" alt="Titan 17 Creator Laptop" loading="lazy">
-                    <h4>Titan 17 Creator Laptop</h4>
-                    <p class="price">₹1,29,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
-
-                <article class="product-card">
-                    <img src="images/Laptops/Lite 14 Student Laptop.jfif" alt="Lite 14 Student Laptop" loading="lazy">
-                    <h4>Lite 14 Student Laptop</h4>
-                    <p class="price">₹36,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
-
-            </div>
+          <article class="product-card">
+            <img
+              src="images/Laptops/Lite 14 Student Laptop.jfif"
+              alt="Lite 14 Student Laptop"
+              loading="lazy"
+            />
+            <h4>Lite 14 Student Laptop</h4>
+            <p class="price">₹36,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
         </div>
+      </div>
 
-        <!-- ========== GAMING ZONE ========== -->
-        <div id="gaming" class="product-group">
-            <h3>Gaming Zone</h3>
-            <div class="product-grid">
+      <!-- ========== GAMING ZONE ========== -->
+      <div id="gaming" class="product-group">
+        <h3>Gaming Zone</h3>
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="images/Gaming/Nova Console 1TB.webp"
+              alt="Nova Console 1TB"
+              loading="lazy"
+            />
+            <h4>Nova Console 1TB</h4>
+            <p class="price">₹44,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Gaming/Nova Console 1TB.webp" alt="Nova Console 1TB" loading="lazy">
-                    <h4>Nova Console 1TB</h4>
-                    <p class="price">₹44,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Gaming/Pulse Wireless Controller.jfif"
+              alt="Pulse Wireless Controller"
+              loading="lazy"
+            />
+            <h4>Pulse Wireless Controller</h4>
+            <p class="price">₹4,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Gaming/Pulse Wireless Controller.jfif" alt="Pulse Wireless Controller" loading="lazy">
-                    <h4>Pulse Wireless Controller</h4>
-                    <p class="price">₹4,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Gaming/Edge Pro Controller.jpg"
+              alt="Edge Pro Controller"
+              loading="lazy"
+            />
+            <h4>Edge Pro Controller</h4>
+            <p class="price">₹8,499</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Gaming/Edge Pro Controller.jpg" alt="Edge Pro Controller" loading="lazy">
-                    <h4>Edge Pro Controller</h4>
-                    <p class="price">₹8,499</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Gaming/Strike Gaming Headset.jfif"
+              alt="Strike Gaming Headset"
+              loading="lazy"
+            />
+            <h4>Strike Gaming Headset</h4>
+            <p class="price">₹3,499</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Gaming/Strike Gaming Headset.jfif" alt="Strike Gaming Headset" loading="lazy">
-                    <h4>Strike Gaming Headset</h4>
-                    <p class="price">₹3,499</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
+          <article class="product-card">
+            <img
+              src="images/Gaming/Blaze Mechanical Keyboard.jfif"
+              alt="Blaze Mechanical Keyboard"
+              loading="lazy"
+            />
+            <h4>Blaze Mechanical Keyboard</h4>
+            <p class="price">₹3,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
 
-                <article class="product-card">
-                    <img src="images/Gaming/Blaze Mechanical Keyboard.jfif" alt="Blaze Mechanical Keyboard" loading="lazy">
-                    <h4>Blaze Mechanical Keyboard</h4>
-                    <p class="price">₹3,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
-
-                <article class="product-card">
-                    <img src="images/Gaming/Viper Gaming Mouse.jpg" alt="Viper Gaming Mouse" loading="lazy">
-                    <h4>Viper Gaming Mouse</h4>
-                    <p class="price">₹1,999</p>
-                    <a href="#contact" class="btn">Buy Now</a>
-                </article>
-
-            </div>
+          <article class="product-card">
+            <img
+              src="images/Gaming/Viper Gaming Mouse.jpg"
+              alt="Viper Gaming Mouse"
+              loading="lazy"
+            />
+            <h4>Viper Gaming Mouse</h4>
+            <p class="price">₹1,999</p>
+            <a href="#contact" class="btn">Buy Now</a>
+          </article>
         </div>
+      </div>
     </section>
     <footer id="contact" class="footer">
-    <div class="footer-grid">
-
+      <div class="footer-grid">
         <div class="footer-brand">
-            <a href="#home" class="footer-logo">
-                <img src="images/logos/Futuristic Zaptron Gaming Logo.png" alt="Zaptron">
-            </a>
-            <p>Your one-stop shop for the latest smartphones, laptops and gaming gear.</p>
+          <a href="#home" class="footer-logo">
+            <img
+              src="images/logos/Futuristic Zaptron Gaming Logo.png"
+              alt="Zaptron"
+            />
+          </a>
+          <p>
+            Your one-stop shop for the latest smartphones, laptops and gaming
+            gear.
+          </p>
         </div>
 
         <div class="footer-col">
-            <h3>Quick Links</h3>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#mobiles">Mobiles</a></li>
-                <li><a href="#laptops">Laptops</a></li>
-                <li><a href="#gaming">Gaming Zone</a></li>
-            </ul>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#mobiles">Mobiles</a></li>
+            <li><a href="#laptops">Laptops</a></li>
+            <li><a href="#gaming">Gaming Zone</a></li>
+          </ul>
         </div>
 
         <div class="footer-col">
-            <h3>Contact Us</h3>
-            <ul>
-                <li><i class="fa-solid fa-envelope"></i>support@zaptron.example</li>
-                <li><i class="fa-solid fa-phone"></i>+91 98765 43210</li>
-                <li><i class="fa-solid fa-location-dot"></i>123 Tech Street, Your City, India</li>
-            </ul>
+          <h3>Contact Us</h3>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i>support@zaptron.example</li>
+            <li><i class="fa-solid fa-phone"></i>+91 98765 43210</li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i>123 Tech Street, Your
+              City, India
+            </li>
+          </ul>
         </div>
 
         <div class="footer-col">
-            <h3>Follow Us</h3>
-            <div class="footer-social">
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-            </div>
+          <h3>Follow Us</h3>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="X (Twitter)"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a href="#" aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+          </div>
         </div>
+      </div>
 
-    </div>
-
-    <div class="footer-bottom">
+      <div class="footer-bottom">
         <p>&copy; 2026 Zaptron. All rights reserved.</p>
         <a href="#home">Back to top <i class="fa-solid fa-arrow-up"></i></a>
-    </div>
-</footer>
-</body>
+      </div>
+    </footer>
+  </body>
 </html>
